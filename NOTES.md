@@ -5,7 +5,7 @@
 
 ## Направление
 - База — минимализм [usualsanya.site](https://usualsanya.site): фиксированный сайдбар-индекс слева, тонкий шрифт, чёрно-белое, одна длинная страница.
-- Ещё референсы: [mashaplotnikova.com](https://mashaplotnikova.com/) (ещё не разобран — сайт недоступен из облачной среды).
+- Ещё референсы (ещё не разобраны — сайты недоступны из облачной среды): [mashaplotnikova.com](https://mashaplotnikova.com/), [core-method.studio/info](https://core-method.studio/info).
 - Точечные детали можно брать из: [therodina.com](https://www.therodina.com/) (акцентные цвета проектов), [bakkenbaeck.com](https://bakkenbaeck.com/) (сдержанность, подписи), [whatthe.link](https://whatthe.link/links.php?category=art) (простота).
 - Структура — по презентации (`reference/presentation-page-*.jpg`), но слайды не используются как обложки.
 
