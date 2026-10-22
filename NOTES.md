@@ -6,6 +6,7 @@
 ## Направление
 - База — минимализм [usualsanya.site](https://usualsanya.site): фиксированный сайдбар-индекс слева, тонкий шрифт, чёрно-белое, одна длинная страница.
 - Ещё референсы (ещё не разобраны — сайты недоступны из облачной среды): [mashaplotnikova.com](https://mashaplotnikova.com/), [core-method.studio](https://core-method.studio/) (нравится весь сайт целиком; разобран по скриншотам), [museumbrotundkunst.de](https://museumbrotundkunst.de/) (нравится дизайн), [choquelegoff.com](https://www.choquelegoff.com/).
+- Продуктовые референсы (нравятся, но это продуктовый дизайн): [v-a-d-i-m.ru](https://v-a-d-i-m.ru/), [anastasia-burmistrova.ru](https://www.anastasia-burmistrova.ru/).
 - Точечные детали можно брать из: [therodina.com](https://www.therodina.com/) (акцентные цвета проектов), [bakkenbaeck.com](https://bakkenbaeck.com/) (сдержанность, подписи), [whatthe.link](https://whatthe.link/links.php?category=art) (простота).
 - Структура — по презентации (`reference/presentation-page-*.jpg`), но слайды не используются как обложки.
 
