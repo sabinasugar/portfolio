@@ -7,6 +7,10 @@
 - Сайт нужен и для поиска работы in-house, и для фриланс-заказчиков.
 - Живёт в Сербии → рынок международный/европейский, удалёнка; основной язык сайта — английский.
 
+## Материалы
+- CV: `reference/cv-international-en.pdf` (4+ года; Travelpayouts/Aviasales, Curves — Yandex Education и Nebius Academy, Pragmatica — Yandex, Tinkoff, Alfa-Bank). На сайте сейчас написано «3+ years» — расходится с CV.
+- Презентация с кампейнами в Figma: https://www.figma.com/deck/vWgVAmk6FXxoVTeTY7kUYI/portfolio — аккаунт Figma, подключённый к Claude (mashkovasabina@gmail.com), пока не имеет к ней доступа.
+
 ## Направление
 - База — минимализм [usualsanya.site](https://usualsanya.site): фиксированный сайдбар-индекс слева, тонкий шрифт, чёрно-белое, одна длинная страница.
 - Ещё референсы (ещё не разобраны — сайты недоступны из облачной среды): [mashaplotnikova.com](https://mashaplotnikova.com/), [core-method.studio](https://core-method.studio/) (нравится весь сайт целиком; разобран по скриншотам), [museumbrotundkunst.de](https://museumbrotundkunst.de/) (нравится дизайн), [choquelegoff.com](https://www.choquelegoff.com/).
