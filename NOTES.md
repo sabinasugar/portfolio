@@ -3,6 +3,10 @@
 Сайт-портфолио Sabina Mashkova (Senior Communication Designer, Travelpayouts).
 Восстановлен из локальной сессии «Сборка портфолио».
 
+## Цель и аудитория
+- Сайт нужен и для поиска работы in-house, и для фриланс-заказчиков.
+- Живёт в Сербии → рынок международный/европейский, удалёнка; основной язык сайта — английский.
+
 ## Направление
 - База — минимализм [usualsanya.site](https://usualsanya.site): фиксированный сайдбар-индекс слева, тонкий шрифт, чёрно-белое, одна длинная страница.
 - Ещё референсы (ещё не разобраны — сайты недоступны из облачной среды): [mashaplotnikova.com](https://mashaplotnikova.com/), [core-method.studio](https://core-method.studio/) (нравится весь сайт целиком; разобран по скриншотам), [museumbrotundkunst.de](https://museumbrotundkunst.de/) (нравится дизайн), [choquelegoff.com](https://www.choquelegoff.com/).
