@@ -13,6 +13,8 @@
 - Все проекты (исходники): https://www.figma.com/design/KSxxfRZPGuTMNMIkzsy8yH/portfolio
 - Структура сайта v1 (схема + вайрфреймы Home, Case, Info, Personal): страница «Structure v1» в https://www.figma.com/design/zxcLmdsgZInFazG84EFy6l — v1 — гибрид сетка → страницы кейсов. Сабина не хочет отдельную страницу на каждый рабочий проект → v2 на той же странице: вариант A (одна длинная страница с липким индексом, проект = модуль) и B (сетка + панель поверх, у панели свой адрес #project); вкладка Posters с выставками. **Выбран вариант B** (сетка обложек + панель поверх, у панели свой адрес #project) — Figma node 12:131.
 
+- Визуальные направления v1: страница «Design v1» в https://www.figma.com/design/zxcLmdsgZInFazG84EFy6l — A · Quiet gallery (core-method, Onest), B · Index (usualsanya, Inter), C · Color (therodina + whatthe.link, Unbounded + Golos Text). Для каждого: главная Work + открытый проект DimBet. Картинки взяты из Figma-файла с проектами. Ждёт выбора.
+
 ## Направление
 - База — минимализм [usualsanya.site](https://usualsanya.site): фиксированный сайдбар-индекс слева, тонкий шрифт, чёрно-белое, одна длинная страница.
 - Ещё референсы (ещё не разобраны — сайты недоступны из облачной среды): [mashaplotnikova.com](https://mashaplotnikova.com/), [core-method.studio](https://core-method.studio/) (нравится весь сайт целиком; разобран по скриншотам), [museumbrotundkunst.de](https://museumbrotundkunst.de/) (нравится дизайн), [choquelegoff.com](https://www.choquelegoff.com/).
