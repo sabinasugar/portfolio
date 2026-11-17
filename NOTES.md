@@ -10,6 +10,8 @@
 ## Материалы
 - CV: `reference/cv-international-en.pdf` (4+ года; Travelpayouts/Aviasales, Curves — Yandex Education и Nebius Academy, Pragmatica — Yandex, Tinkoff, Alfa-Bank). На сайте сейчас написано «3+ years» — расходится с CV.
 - Презентация с кампейнами в Figma: https://www.figma.com/deck/vWgVAmk6FXxoVTeTY7kUYI/portfolio — аккаунт Figma, подключённый к Claude (mashkovasabina@gmail.com), пока не имеет к ней доступа.
+- Все проекты (исходники): https://www.figma.com/design/KSxxfRZPGuTMNMIkzsy8yH/portfolio
+- Структура сайта v1 (схема + вайрфреймы Home, Case, Info, Personal): страница «Structure v1» в https://www.figma.com/design/zxcLmdsgZInFazG84EFy6l — рекомендован гибрид: сетка обложек → страницы кейсов; ждёт решения.
 
 ## Направление
 - База — минимализм [usualsanya.site](https://usualsanya.site): фиксированный сайдбар-индекс слева, тонкий шрифт, чёрно-белое, одна длинная страница.
