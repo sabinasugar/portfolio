@@ -11,7 +11,7 @@
 - CV: `reference/cv-international-en.pdf` (4+ года; Travelpayouts/Aviasales, Curves — Yandex Education и Nebius Academy, Pragmatica — Yandex, Tinkoff, Alfa-Bank). На сайте сейчас написано «3+ years» — расходится с CV.
 - Презентация с кампейнами в Figma: https://www.figma.com/deck/vWgVAmk6FXxoVTeTY7kUYI/portfolio — аккаунт Figma, подключённый к Claude (mashkovasabina@gmail.com), пока не имеет к ней доступа.
 - Все проекты (исходники): https://www.figma.com/design/KSxxfRZPGuTMNMIkzsy8yH/portfolio
-- Структура сайта v1 (схема + вайрфреймы Home, Case, Info, Personal): страница «Structure v1» в https://www.figma.com/design/zxcLmdsgZInFazG84EFy6l — рекомендован гибрид: сетка обложек → страницы кейсов; ждёт решения.
+- Структура сайта v1 (схема + вайрфреймы Home, Case, Info, Personal): страница «Structure v1» в https://www.figma.com/design/zxcLmdsgZInFazG84EFy6l — v1 — гибрид сетка → страницы кейсов. Сабина не хочет отдельную страницу на каждый рабочий проект → v2 на той же странице: вариант A (одна длинная страница с липким индексом, проект = модуль) и B (сетка + панель поверх, у панели свой адрес #project); вкладка Posters с выставками. Ждёт выбора A/B.
 
 ## Направление
 - База — минимализм [usualsanya.site](https://usualsanya.site): фиксированный сайдбар-индекс слева, тонкий шрифт, чёрно-белое, одна длинная страница.
@@ -25,6 +25,8 @@
 - Контакты пока не показываем («Contacts coming soon»).
 
 ## Открытые задачи
+- Новые проекты: Black Friday (айдентика с локализацией на разные страны), Serene Gallery (приглашения, вне TP, их много). Нужны материалы.
+- Вкладка Posters: постеры + список выставок (год, название, площадка, город) — нужен список от Сабины.
 - Галерея картинок в проектах скучная (просто flex-ряд) — ждём референсы, затем переделать.
 - DimBet и три Merch — пока кадры вырезаны из слайдов презентации; заменить на оригиналы, когда будут папки.
 - Best Shot / Digital Garden / State of Travel восстановлены из превью прошлой сессии — возможно, ниже разрешением, чем оригиналы.
