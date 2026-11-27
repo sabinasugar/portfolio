@@ -52,7 +52,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* ---------- hero ---------- */
 .hero {
-  padding: 152px var(--gutter) 120px;
+  padding: 96px var(--gutter) 72px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -183,6 +183,12 @@ button.card:focus-visible .card__cover { border-radius: var(--hover-radius); }
 .project__text h3 { font-size: var(--fs-s); font-weight: 400; color: var(--ink-3); padding-top: 6px; }
 .project__text p { line-height: 1.5; }
 
+.project__end { display: flex; flex-direction: column; gap: 12px; padding-top: 40px; margin-top: 12px; border-top: 1px solid var(--line); }
+.project__next { font-size: var(--fs-l); text-align: left; transition: color 0.2s var(--ease); }
+.project__next:hover { color: var(--ink-2); }
+.project__end p { color: var(--ink-3); }
+.project__end a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); }
+
 /* justified rows: every item grows by its aspect ratio, so a row fills the width at one height */
 .row { display: flex; gap: 8px; }
 .row figure { flex: var(--ar) 1 0; min-width: 0; }
@@ -253,7 +259,8 @@ button.card:focus-visible .card__cover { border-radius: var(--hover-radius); }
   .site-header__meta { grid-column: 1 / -1; order: 3; }
   .site-header__name { font-size: 20px; }
   .site-nav { gap: 16px; }
-  .hero, .manifesto { padding: 72px var(--gutter) 64px; }
+  .hero { padding: 48px var(--gutter) 48px; }
+  .manifesto { padding: 72px var(--gutter) 64px; }
   .grid { grid-template-columns: 1fr; }
   .section, .bio { grid-template-columns: 1fr; gap: 16px; padding-top: 64px; }
   .bio { padding-top: 0; }

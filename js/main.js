@@ -47,59 +47,79 @@
   const body = panel.querySelector('.panel__body');
   const drawer = panel.querySelector('.panel__drawer');
   const order = [...document.querySelectorAll('template[data-project]')].map((t) => t.dataset.project);
+  const page = [...document.querySelectorAll('.site-header, main, .site-footer')];
   let current = null;
   let opener = null;
+  let pushed = false; // true when the open panel has its own history entry, so Back closes it
 
-  function open(slug, push) {
+  function titleOf(slug) {
+    return document.querySelector('template[data-project="' + slug + '"]').dataset.title;
+  }
+
+  function open(slug, mode) {
     const tpl = document.querySelector('template[data-project="' + slug + '"]');
     if (!tpl) return;
     if (!current) opener = document.activeElement;
     current = slug;
     body.replaceChildren(tpl.content.cloneNode(true));
     body.querySelectorAll('.carousel').forEach(initCarousel);
+    const next = order[(order.indexOf(slug) + 1) % order.length];
+    body.querySelectorAll('[data-next-title]').forEach((el) => { el.textContent = titleOf(next); });
     drawer.scrollTop = 0;
     panel.classList.add('is-open');
+    page.forEach((el) => { el.inert = true; });
     document.body.classList.add('is-locked');
     requestAnimationFrame(() => panel.classList.add('is-visible'));
     drawer.focus({ preventScroll: true });
-    if (push) history.pushState(null, '', '#' + slug);
+    if (mode === 'push') { history.pushState({ panel: true }, '', '#' + slug); pushed = true; }
+    if (mode === 'replace') history.replaceState(history.state, '', '#' + slug);
     document.title = tpl.dataset.title + ' — Sabina Mashkova';
   }
 
-  function close(push) {
+  function hide() {
     if (!current) return;
     current = null;
     panel.classList.remove('is-visible');
+    page.forEach((el) => { el.inert = false; });
     document.body.classList.remove('is-locked');
     setTimeout(() => { if (!current) { panel.classList.remove('is-open'); body.replaceChildren(); } }, 250);
-    if (push) history.pushState(null, '', location.pathname);
     document.title = 'Sabina Mashkova — Communication Designer';
     if (opener) opener.focus({ preventScroll: true });
   }
 
+  function close() {
+    if (!current) return;
+    if (pushed) { pushed = false; history.back(); return; } // popstate hides the panel
+    history.replaceState(null, '', location.pathname + location.search);
+    hide();
+  }
+
+  // Prev / Next replace the address instead of adding history, so Back always returns to the grid.
   function step(d) {
     const i = order.indexOf(current);
-    open(order[(i + d + order.length) % order.length], true);
+    open(order[(i + d + order.length) % order.length], 'replace');
   }
 
   document.querySelectorAll('[data-open]').forEach((el) => {
-    el.addEventListener('click', () => open(el.dataset.open, true));
+    el.addEventListener('click', () => open(el.dataset.open, 'push'));
   });
-  panel.querySelector('.panel__close').addEventListener('click', () => close(true));
-  panel.querySelector('.panel__backdrop').addEventListener('click', () => close(true));
-  panel.querySelector('[data-step="-1"]').addEventListener('click', () => step(-1));
-  panel.querySelector('[data-step="1"]').addEventListener('click', () => step(1));
+  panel.querySelector('.panel__close').addEventListener('click', close);
+  panel.querySelector('.panel__backdrop').addEventListener('click', close);
+  panel.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-step]');
+    if (btn) step(Number(btn.dataset.step));
+  });
   document.addEventListener('keydown', (e) => {
     if (!current) return;
-    if (e.key === 'Escape') close(true);
+    if (e.key === 'Escape') close();
     if (e.key === 'ArrowRight' && !e.target.closest('.carousel__track')) step(1);
     if (e.key === 'ArrowLeft' && !e.target.closest('.carousel__track')) step(-1);
   });
 
   const fromHash = () => {
     const slug = location.hash.slice(1);
-    if (order.includes(slug)) open(slug, false);
-    else close(false);
+    if (order.includes(slug)) open(slug, null);
+    else { pushed = false; hide(); }
   };
   window.addEventListener('popstate', fromHash);
   fromHash();
