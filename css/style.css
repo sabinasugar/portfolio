@@ -59,6 +59,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   gap: 24px;
   text-align: center;
 }
+.hero__portrait { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
 .hero h1 {
   font-size: var(--fs-xl);
   font-weight: 500;
@@ -275,6 +276,7 @@ a.links__row:hover { color: var(--ink-2); }
   .site-header__name { font-size: 20px; }
   .site-nav { gap: 16px; }
   .hero { padding: 48px var(--gutter) 48px; }
+  .hero__portrait { width: 88px; height: 88px; }
   .manifesto { padding: 72px var(--gutter) 64px; }
   .grid { grid-template-columns: 1fr; }
   .section, .bio { grid-template-columns: 1fr; gap: 16px; padding-top: 64px; }
