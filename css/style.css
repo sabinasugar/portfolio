@@ -186,6 +186,8 @@ button.card:focus-visible .card__cover { border-radius: var(--hover-radius); }
 .project__text h3 { font-size: var(--fs-s); font-weight: 400; color: var(--ink-3); padding-top: 6px; }
 .project__text p { line-height: 1.5; }
 
+.case { display: flex; flex-direction: column; margin: 0 -56px; }
+.case img { display: block; width: 100%; height: auto; }
 .project__end { display: flex; flex-direction: column; gap: 12px; padding-top: 40px; margin-top: 12px; border-top: 1px solid var(--line); }
 .project__next { text-align: left; transition: color 0.2s var(--ease); }
 .project__next:hover { color: var(--ink-2); }
@@ -291,6 +293,7 @@ a.links__row:hover { color: var(--ink-2); }
   .steps { grid-template-columns: 1fr; }
   .panel__bar { padding: 16px; }
   .panel__body { padding: 4px 16px 48px; }
+  .case { margin: 0 -16px; }
   .project__text { grid-template-columns: 1fr; gap: 8px; }
   .row { flex-wrap: wrap; }
   .row figure { flex: 1 1 calc(50% - 4px); }
